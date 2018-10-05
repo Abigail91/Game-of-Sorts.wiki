@@ -1,4 +1,4 @@
-#Descripción del problema
+# Descripción del problema
 Se desea implementar un juego Side Scroller en el que el jugador maneja un caballero montado en un grifo que tiene que atacar y evitar ataque de dragones. El grifo se puede mover en cualquier dirección sin embargo el juego va avanzando hacia la derecha. Cada dragón debe tener atributos como: nombre, velocidad, edad, resistencia, clase y padre(a excepción del primero); si un padre muere se le debe buscar un reemplazo. Tanto los dragones como el caballero pueden lanzar fuego para atacar al enemigo. Si 3 dragones logran pasar al caballero el juego termina.
  Los dragones aparecerán por oleadas, cada oleada sera un 20% mayor a la anterior; cada vez que el caballero ataque a un dragón la oleada va a cambiar su alineación de acuerdo a la siguiente secuencia:
 * Según su edad usando selection sort.
