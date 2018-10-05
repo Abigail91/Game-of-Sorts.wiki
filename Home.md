@@ -6,5 +6,6 @@ Se desea implementar un juego Side Scroller en el que el jugador maneja un cabal
 * Según su edad usando quick sort.
 * Árbol binario por familias.
 * Árbol AVL por edades.
+
  El juego debe tener un server con la unica tarea de generar las oleadas, el cual se implementara con REST API que se ejecutara en WebSphere Application Server Liberty.
  Tanto el server como el cliente deberán tener un log de eventos.
