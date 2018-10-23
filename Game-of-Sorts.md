@@ -12,3 +12,9 @@ Se desea implementar un juego Side Scroller en el que el jugador maneja un cabal
 
 ## Planificación y administración del proyecto
 [Historias de usuario y su descomposición.](https://github.com/Abigail91/Game-of-Sorts/issues)
+
+### Distribución de historias de usuario por criticalidad y secuencia
+![](https://github.com/Abigail91/Game-of-Sorts/blob/Break/Sample/Criticalidad.png)
+
+### Asignación de tareas a cada miembro del equipo. 
+![](https://github.com/Abigail91/Game-of-Sorts/blob/Break/Sample/Distribuci%C3%B3n.png)
