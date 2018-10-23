@@ -10,3 +10,5 @@ Se desea implementar un juego Side Scroller en el que el jugador maneja un cabal
  El juego debe tener un server con la unica tarea de generar las oleadas, el cual se implementara con REST API que se ejecutara en WebSphere Application Server Liberty.
  Tanto el server como el cliente deberán tener un log de eventos.
 
+## Planificación y administración del proyecto
+[Historias de usuario y su descomposición.](https://github.com/Abigail91/Game-of-Sorts/issues)
